@@ -1,0 +1,28 @@
+# Built application files
+*.apk
+*.apks
+*.aab
+
+# Gradle & Kotlin caches
+.gradle/
+.kotlin/
+build/
+*/build/
+app/build/
+
+# Local configuration & secrets
+local.properties
+app/google-services.json
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+.idea/caches
+.idea/libraries
+.idea/modules.xml
+.idea/workspace.xml
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
